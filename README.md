@@ -52,10 +52,40 @@ Figure -02 HALF Subtractor
 
 /* Program to design a half adder and full adder circuit and verify its truth table in quartus using Verilog programming.
 
-Developed by: RegisterNumber:*/
+
+Developed by: Naveen M
+
+RegisterNumber:*/212225230198
+```
+module expde3 (
+    input A, B, Cin,
+    output SUM, CARRY, BO, DIFF
+);
+
+assign SUM = A ^ B ^ Cin;
+
+assign CARRY = (A & B) | (B & Cin) | (A & Cin);
+
+assign DIFF = A ^ B ^ Cin;
+
+assign BO = (~A & B) | (~A & Cin) | (B & Cin);
+
+endmodule
+```
+
 
 **RTL Schematic**
 
+<img width="1920" height="1080" alt="714995749-f3d6e84d-1478-4c1f-bf89-c6fe08ce2d1d" src="https://github.com/user-attachments/assets/8fe6823b-c4c1-47ae-85a8-38a491586af5" />
+
+
 **Output/TIMING Waveform**
 
+<img width="1692" height="930" alt="643217557-cec3b18f-542f-4612-a4e5-5ed95c569e5f" src="https://github.com/user-attachments/assets/9732dd3f-b651-44f3-9184-cc6f1c4a8644" />
+
+
+
 **Result:**
+
+
+
